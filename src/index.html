@@ -6,19 +6,28 @@
     <title>protfolio</title>
     <link rel="stylesheet" href="output.css">
 </head>
-<body class="bg-yellow-200 p-3 ">
+<body class="bg-gradient-to-r from-pink-500 to-rose-500">
+<div class="p-3">
      <!-- the content of portfolio -->
       <header>
-        <!-- <div class=" "> -->
-        <div >
-             <div class="grid shadow-4xl place-content-center gap-1 bg-slate-50 font-semibold capitalize rounded-lg py-2 md:px-4 md:flex md:w-full md:h-14 md:rounded-lg md:justify-between">
-
-              <a class=" md:text-xl text-2xl text-red-900" href="#about">about me</a>
-              <a class="md:text-xl text-2xl  text-red-900" href="#skils">skills</a>
-              <a class="md:text-xl text-2xl text-red-900" href="#project">projects</a>
-              <a class="md:text-xl text-2xl text-red-900" href="#cert">certificates</a>
-              <a class="md:text-xl text-2xl text-red-900" href="#contact">contact me</a>
-             </div>
+        <div class="flex justify-between items-center bg-slate-50 font-semibold capitalize rounded-lg py-2 px-4">
+            <a class="text-2xl text-red-900" href="#">My Portfolio</a>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-red-900 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="menu" class="hidden md:flex md:items-center md:w-auto w-full">
+                <div class="grid shadow-4xl place-content-center gap-1 bg-slate-50 font-semibold capitalize rounded-lg py-2 md:px-4 md:flex md:w-full md:h-14 md:rounded-lg md:justify-between">
+                    <a class=" md:text-xl text-2xl text-red-900 px-4 py-2 rounded-lg hover:bg-red-900 hover:text-white transition-all duration-300" href="#about">about me</a>
+                    <a class="md:text-xl text-2xl  text-red-900 px-4 py-2 rounded-lg hover:bg-red-900 hover:text-white transition-all duration-300" href="#skils">skills</a>
+                    <a class="md:text-xl text-2xl text-red-900 px-4 py-2 rounded-lg hover:bg-red-900 hover:text-white transition-all duration-300" href="#project">projects</a>
+                    <a class="md:text-xl text-2xl text-red-900 px-4 py-2 rounded-lg hover:bg-red-900 hover:text-white transition-all duration-300" href="#cert">certificates</a>
+                    <a class="md:text-xl text-2xl text-red-900 px-4 py-2 rounded-lg hover:bg-red-900 hover:text-white transition-all duration-300" href="#contact">contact me</a>
+                </div>
+            </div>
         </div>
       </header>
 
@@ -48,7 +57,7 @@
      <div id="skills" >
         <div class="my-2 py-2 w-full border-dotted border-2 border-black rounded-2xl  md:mx-3">
             <div class="text-center capitalize  text-xl md:text-2xl font-semibold underline-offset-2 underline ">skills </div>
-        <div class="md:flex md:justify-between flex">
+        <div class="md:flex md:justify-around flex flex-wrap justify-center">
                
          <div class="capitalize  text-xl md:text-2xl pl-5">
               <p class=" capitalize  text-red-900 font-semibold underline-offset-2 underline ">techincal skills:</p>
@@ -81,9 +90,9 @@
 
     
      <div id="project" >
-        <div class="my-2 py-2 p-4 border-dotted border-2 h-[40vh] w-full border-black rounded-2xl">
+        <div class="my-2 py-2 p-4 border-dotted border-2 h-auto w-full border-black rounded-2xl">
             <div class="text-center capitalize  text-xl md:text-2xl font-semibold underline-offset-2 underline pt-2">project </div>
-             <div class="md:flex md:justify-between">
+             <div class="md:flex md:justify-around">
                 <div class=" capitalize  text-red-900 font-semibold underline-offset-2 underline p-5" >project1</div>
                 <div class=" capitalize  text-red-900 font-semibold underline-offset-2 underline p-5">project2</div>
              </div>
@@ -93,9 +102,9 @@
 
 <!-- fifth page(certification) -->
      <div id="cert" >
-        <div class="my-2 py-2 p-4 border-dotted border-2 h-[30vh] w-full border-black rounded-2xl">
+        <div class="my-2 py-2 p-4 border-dotted border-2 h-auto w-full border-black rounded-2xl">
             <div class="text-center capitalize  text-xl md:text-2xl font-semibold underline-offset-2 underline pt-2">certificates</div>
-            <div class="md:flex md:justify-between">
+            <div class="md:flex md:justify-around">
                 <div class=" capitalize  text-red-900 font-semibold underline-offset-2 underline p-5" >certificate1</div>
                 <div class=" capitalize  text-red-900 font-semibold underline-offset-2 underline p-5">certificate2</div>
              </div>
@@ -109,7 +118,7 @@
  <div id="contact">
     <div class="my-5 py-2 p-4 border-dotted border-2  border-black rounded-2xl">
         <div class="text-center capitalize  text-xl md:text-2xl font-semibold underline-offset-2 underline pt-2">contact me</div>
-        <div class="flex flex-col items-center gap-4 rounded-xl md:grid md:grid-row-3 md:place-items-center md:gap-0">
+        <div class="flex justify-center items-center gap-4 rounded-xl md:grid md:grid-cols-3 md:place-items-center md:gap-0">
             <div>
                 <a  href="mailto:yadavpadmshri@gmail.com">
                     <img class="w-10 h-10 " src="https://static.vecteezy.com/system/resources/thumbnails/006/692/085/small/mail-email-icon-template-black-color-editable-mail-email-icon-symbol-flat-illustration-for-graphic-and-web-design-free-vector.jpg" alt="gmail icon">
@@ -130,5 +139,13 @@
  </div>
 
      
+<script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+
+    menuBtn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+    });
+</script>
 </body>
 </html>
